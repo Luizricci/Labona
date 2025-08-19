@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Carlos Lourenço - Pizzaria La Bonna</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1 class="logo-text">La Bonna</h1>
+                    <span class="logo-subtitle">Pizzaria</span>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Voltar ao Site</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://pedir.delivery/app/labonnacampinas/menu" target="_blank" class="nav-link pedido-btn">Fazer Pedido</a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh; padding-top: 100px;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Unidade Carlos Lourenço</span>
+                <h1 class="section-title">Cardápio Completo</h1>
+                <p class="section-description">
+                    Rua Francisco Duarte de Rezende, 603 - Jardim Carlos Lourenço - Campinas/SP<br>
+                    <strong>Telefone:</strong> (19) 3254-1971 | <strong>Horário:</strong> 18:30h às 22:45h
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section class="cardapio-preview">
+        <div class="container">
+            <div class="cardapio-categories">
+                <button class="category-btn active" data-category="pizzas">
+                    <i class="fas fa-pizza-slice"></i>
+                    Pizzas
+                </button>
+                <button class="category-btn" data-category="bebidas">
+                    <i class="fas fa-wine-bottle"></i>
+                    Bebidas
+                </button>
+                <button class="category-btn" data-category="sobremesas">
+                    <i class="fas fa-ice-cream"></i>
+                    Sobremesas
+                </button>
+                <button class="category-btn" data-category="promocoes">
+                    <i class="fas fa-tags"></i>
+                    Promoções
+                </button>
+            </div>
+            
+            <div class="cardapio-items" id="cardapio-items">
+                <!-- Items serão carregados pelo JavaScript -->
+            </div>
+            
+            <div class="cardapio-footer">
+                <a href="https://pedir.delivery/app/labonnacampinas/menu" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-shopping-cart"></i>
+                    Fazer Pedido Online
+                </a>
+                <a href="tel:01932541971" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i>
+                    Ligar para Pedido
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informações da Unidade -->
+    <section class="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Informações da Unidade</h2>
+            </div>
+            
+            <div class="contato-content" style="grid-template-columns: 1fr; text-align: center;">
+                <div class="unidade-card featured" style="max-width: 500px; margin: 0 auto;">
+                    <div class="unidade-header">
+                        <h3>Carlos Lourenço</h3>
+                        <span class="unidade-cidade">Campinas/SP</span>
+                    </div>
+                    <div class="unidade-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Rua Francisco Duarte de Rezende, 603<br>Jardim Carlos Lourenço</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Todos os dias: 18:30h às 22:45h</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:01932541971">(19) 3254-1971</a>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-truck"></i>
+                            <span>Delivery disponível</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3 class="logo-text">La Bonna</h3>
+                        <span class="logo-subtitle">Pizzaria</span>
+                    </div>
+                    <p>Unidade Carlos Lourenço - Campinas/SP</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> (19) 3254-1971</p>
+                        <p><i class="fas fa-clock"></i> 18:30h às 22:45h</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Rua Francisco Duarte de Rezende, 603</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Voltar ao Site</a></li>
+                        <li><a href="https://pedir.delivery/app/labonnacampinas/menu" target="_blank">Fazer Pedido</a></li>
+                        <li><a href="../index.html#unidades">Outras Unidades</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pizzaria La Bonna. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float">
+        <a href="http://wa.me/5519992244578" target="_blank" title="Fale conosco no WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/cardapio.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>
